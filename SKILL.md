@@ -17,7 +17,7 @@ Make UI that works for keyboard, screen-reader, voice-control, low-vision, cogni
 
 | Category | When to Use |
 | --- | --- |
-| [Components](components.md) | Dialog, nav, menu, tabs, select, switch, slider, accordion, tooltip, toast, carousel, table, drag and drop |
+| [Components](components.md) | Dialog, popover, nav, menu, tabs, select, switch, slider, accordion, tooltip, toast, carousel, table, media, drag and drop |
 | [Forms and auth](forms-and-auth.md) | Labels, errors, autocomplete, password, search, session timeouts |
 | [Visual and motion](visual-and-motion.md) | Contrast, focus, reflow, text spacing, color-alone, motion |
 | [Verification](verification.md) | Lint, axe, Playwright, CI, manual checks |
@@ -50,7 +50,7 @@ For every interactive element, decide four things before writing it: **role**, *
 
 ### 4. Name every control, and leave no placeholders
 
-Icon-only buttons get `aria-label` or visually hidden text; the icon gets `aria-hidden="true"`. If a control has visible text, its accessible name must contain that text (Label in Name). (4.1.2, 2.5.3)
+Icon-only buttons get `aria-label` or visually hidden text; the icon gets `aria-hidden="true"`. If a named control also contains a decorative icon, image, or emoji, hide that decoration (`alt=""` or `aria-hidden="true"`) so it does not leak into the accessible name. If a control has visible text, its accessible name must contain that text (Label in Name). Do not replace visible text with a different `aria-label`. (4.1.2, 2.5.3)
 
 Never ship `alt="image"`, `aria-label="button"`, `"Field 1"`, `"Click here"`, `TODO`, or lorem ipsum in accessible names. When real content needs human knowledge (a product photo's alt text), write the best version possible and flag it in the handoff.
 
@@ -58,13 +58,13 @@ Never ship `alt="image"`, `aria-label="button"`, `"Field 1"`, `"Click here"`, `T
 
 Every field has a visible `<label>`. A placeholder is never the label. Errors are text, linked with `aria-describedby`, and set `aria-invalid="true"`. Personal-data fields get `autocomplete`. See [forms-and-auth.md](forms-and-auth.md).
 
-Informative images get alt that describes purpose; decorative ones get `alt=""`. Never omit `alt`. Set `<html lang>` and a descriptive `<title>`. Use landmarks, one `h1`, and never skip heading levels. Link text must make sense on its own. (1.1.1, 3.1.1, 2.4.2, 1.3.1, 2.4.1, 2.4.4)
+Informative images get alt that describes the job the image does, not a generic inventory of pixels. Decorative ones get `alt=""`. Never omit `alt`. A `<figcaption>` does not replace alt: `alt=""` hides the image from assistive technology even when a caption is visible. Do not wrap a lone data table in `<figure>` and drop `<caption>`. AI-generated alt is a first draft. Set `<html lang>` and a descriptive `<title>`. Use landmarks, one `h1`, and never skip heading levels. Link text must make sense on its own. (1.1.1, 3.1.1, 2.4.2, 1.3.1, 2.4.1, 2.4.4)
 
 ### 6. ARIA fills gaps; it does not paper over them
 
 Do not duplicate native semantics (`<button role="button">`, `<nav role="navigation">`). Site navigation is `<nav>` + links + disclosure buttons, never `role="menu"` or `menubar`. A widget role (tabs, combobox, listbox, menu, tree, grid) requires its full APG keyboard pattern — or a library. Never put `aria-hidden="true"` on a focusable element or an ancestor of one. Expose state with `aria-expanded`, `aria-pressed`, `aria-checked`, `aria-selected`, `aria-current="page"`. Async status goes in `role="status"` or `aria-live="polite"`; `role="alert"` only for urgent errors. (4.1.2, 4.1.3)
 
-Never use positive `tabindex`. Use `tabindex="0"` only on a custom widget that also has a role and full keyboard support. Every pointer action has a keyboard path. Targets are at least 24×24 CSS px, or have enough spacing. (2.4.3, 2.1.1, 2.5.7, 2.5.8)
+Never use positive `tabindex`. Use `tabindex="0"` only on a custom widget that also has a role and full keyboard support. Every pointer action has a keyboard path. Targets are at least 24×24 CSS px, or have enough spacing. Keep live regions in the DOM before updating their text. (2.4.3, 2.1.1, 2.5.7, 2.5.8, 4.1.3)
 
 ### 7. Visual and motion
 
@@ -148,7 +148,7 @@ Record what was checked, how, what was not checked, and which manual tests remai
 
 ## Reference files
 
-- [components.md](components.md) — dialog, nav, menu, tabs, select, switch, slider, accordion, tooltip, toast, carousel, table, drag and drop
+- [components.md](components.md) — dialog, popover, nav, menu, tabs, select, switch, slider, accordion, tooltip, toast, carousel, table, media, drag and drop
 - [forms-and-auth.md](forms-and-auth.md) — labels, errors, autocomplete, password, search, timeouts
 - [visual-and-motion.md](visual-and-motion.md) — contrast, focus, reflow, motion
 - [verification.md](verification.md) — lint, tests, CI, manual checks

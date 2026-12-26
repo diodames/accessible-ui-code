@@ -47,6 +47,8 @@ Wrap them in `<search>` (or a `<form role="search">`). Use `type="search"`, a la
 
 Do not ask again for information already entered, such as the shipping address for billing. Offer "same as shipping." (3.3.7)
 
+If the product offers help, contact, or chat, keep that mechanism in the same relative place across pages in the flow. (3.2.6)
+
 ## Session timeouts
 
 Avoid time limits that are not needed. Browsing, news, and shopping do not need them. Justified cases: ticket holds, shared computers, timed exams (with extended time available).

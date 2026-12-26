@@ -1,0 +1,577 @@
+{
+  "generated_at": "2026-12-26T01:55:21.583839+00:00",
+  "since": "2026-12-05T01:55:21.006372+00:00",
+  "sources": {
+    "digest": "https://www.kerningdigest.com/api/digest",
+    "digest_generated_at": "2026-12-25T03:02:52.042326+00:00",
+    "pool": "https://raw.githubusercontent.com/diodames/Kerning/data/pool.json",
+    "pool_updated_at": "2026-12-25T23:57:25.516042+00:00",
+    "days": "https://raw.githubusercontent.com/diodames/Kerning/data/days/index.json",
+    "days_updated_at": "2026-12-25T03:02:52.027642+00:00"
+  },
+  "count": 49,
+  "items": [
+    {
+      "title": "24 Accessibility Things That Bring Me Joy",
+      "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+      "canonical_url": "https://24a11y.com/2026/24-accessibility-things-that-bring-me-joy",
+      "source": "Bluesky",
+      "first_seen": "2026-12-01T15:05:55+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "digest:monthly:items",
+        "digest:monthly:candidates"
+      ]
+    },
+    {
+      "title": "Writing Accessible Training Instructions for Screen Reader Users",
+      "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+      "canonical_url": "https://24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users",
+      "source": "Bluesky",
+      "first_seen": "2026-12-03T18:06:21+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "digest:monthly:items",
+        "digest:monthly:candidates"
+      ]
+    },
+    {
+      "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
+      "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
+      "canonical_url": "https://24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most",
+      "source": "Bluesky",
+      "first_seen": "2026-12-04T06:45:05+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "days:2026-12-05"
+      ]
+    },
+    {
+      "title": "The Accessibility Book Club",
+      "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
+      "canonical_url": "https://24a11y.com/2026/the-accessibility-book-club",
+      "source": "Bluesky",
+      "first_seen": "2026-12-06T03:13:10.538596+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "pool",
+        "days:2026-12-05"
+      ]
+    },
+    {
+      "title": "Show HN: I built an accessibility-first writing and research app",
+      "url": "https://news.ycombinator.com/item?id=50784844",
+      "canonical_url": "https://news.ycombinator.com/item?id=50784844",
+      "source": "Hacker News",
+      "first_seen": "2026-12-06T21:50:10.397543+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+      "url": "https://kerfcss.dev/",
+      "canonical_url": "https://kerfcss.dev",
+      "source": "Hacker News",
+      "first_seen": "2026-12-07T15:11:47.409989+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "The History of WAI-ARIA",
+      "url": "https://vale.rocks/posts/aria-history",
+      "canonical_url": "https://vale.rocks/posts/aria-history",
+      "source": "Bluesky",
+      "first_seen": "2026-12-07T15:11:47.409989+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Build an Accessible Responsive Header Navigation with HTML and CSS - HTMHell",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/7",
+      "canonical_url": "https://htmhell.dev/adventcalendar/2026/7",
+      "source": "Bluesky",
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Why (Digital) Accessibility Is Failing: Systemic Ableism",
+      "url": "https://www.24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism/",
+      "canonical_url": "https://24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism",
+      "source": "Bluesky",
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "You Can’t be Accessible if People Can’t Understand You",
+      "url": "https://www.24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you/",
+      "canonical_url": "https://24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you",
+      "source": "Bluesky",
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Forced Colour Testing",
+      "url": "https://www.24a11y.com/2026/forced-colour-testing/",
+      "canonical_url": "https://24a11y.com/2026/forced-colour-testing",
+      "source": "Bluesky",
+      "first_seen": "2026-12-08T18:15:44.440693+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "An accessible product page that still looks good - HTMHell",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/9",
+      "canonical_url": "https://htmhell.dev/adventcalendar/2026/9",
+      "source": "Bluesky",
+      "first_seen": "2026-12-09T20:49:55.670005+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Why Accessibility Expertise Matters More in an AI World",
+      "url": "https://www.24a11y.com/2026/why-accessibility-expertise-matters-more-in-an-ai-world/",
+      "canonical_url": "https://24a11y.com/2026/why-accessibility-expertise-matters-more-in-an-ai-world",
+      "source": "Bluesky",
+      "first_seen": "2026-12-09T20:49:55.670005+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Most of What I’ve Learned About Focus Styles",
+      "url": "https://www.24a11y.com/2026/most-of-what-ive-learned-about-focus-styles/",
+      "canonical_url": "https://24a11y.com/2026/most-of-what-ive-learned-about-focus-styles",
+      "source": "Bluesky",
+      "first_seen": "2026-12-11T05:49:16.089806+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "An accessibility and agentic layer for Rust UI applications, built on AccessKit",
+      "url": "https://github.com/orhun/molerat",
+      "canonical_url": "https://github.com/orhun/molerat",
+      "source": "Hacker News",
+      "first_seen": "2026-12-11T23:22:37.954010+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Marvel's Wolverine Wins Innovation in Accessibility Award",
+      "url": "https://support.insomniac.games/hc/en-us/articles/52228548716819-What-Accessibility-options-does-Marvel-s-Wolverine-feature",
+      "canonical_url": "https://support.insomniac.games/hc/en-us/articles/52228548716819-What-Accessibility-options-does-Marvel-s-Wolverine-feature",
+      "source": "Hacker News",
+      "first_seen": "2026-12-11T23:22:37.954010+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Show HN: An interactive teardown of PDF accessibility remediatio",
+      "url": "https://pdfhound.com/examples/pdf-teardown",
+      "canonical_url": "https://pdfhound.com/examples/pdf-teardown",
+      "source": "Hacker News",
+      "first_seen": "2026-12-11T23:22:37.954010+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Your AI Described 40 Images in 30 Seconds. Here’s the Fix",
+      "url": "https://www.24a11y.com/2026/your-ai-described-40-images-in-30-seconds-heres-the-fix/",
+      "canonical_url": "https://24a11y.com/2026/your-ai-described-40-images-in-30-seconds-heres-the-fix",
+      "source": "Bluesky",
+      "first_seen": "2026-12-11T23:22:37.954010+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Accessible Figures with figure and figcaption",
+      "url": "https://www.24a11y.com/2026/accessible-figures-with-figure-and-figcaption/",
+      "canonical_url": "https://24a11y.com/2026/accessible-figures-with-figure-and-figcaption",
+      "source": "Bluesky",
+      "first_seen": "2026-12-13T06:24:05.647237+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "The Most Impactful Cognitive Shifts in WCAG 2.2 (and 3.0)",
+      "url": "https://www.24a11y.com/2026/the-most-impactful-cognitive-shifts-in-wcag-2-2-and-3-0/",
+      "canonical_url": "https://24a11y.com/2026/the-most-impactful-cognitive-shifts-in-wcag-2-2-and-3-0",
+      "source": "Bluesky",
+      "first_seen": "2026-12-13T16:21:56.529864+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "pool",
+        "days:2026-12-13"
+      ]
+    },
+    {
+      "title": "Accessible interactive SVG maps - HTMHell",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/13/",
+      "canonical_url": "https://htmhell.dev/adventcalendar/2026/13",
+      "source": "Bluesky",
+      "first_seen": "2026-12-13T23:44:27.310255+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Socioeconomic Barriers to Web Access",
+      "url": "https://www.24a11y.com/2026/socioeconomic-barriers-to-web-access/",
+      "canonical_url": "https://24a11y.com/2026/socioeconomic-barriers-to-web-access",
+      "source": "Bluesky",
+      "first_seen": "2026-12-13T23:44:27.310255+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "AI displaces accessibility",
+      "url": "https://productpicnic.com/archive/ai-displaces-accessibility/?utm_source=productpicnic&utm_medium=email",
+      "canonical_url": "https://productpicnic.com/archive/ai-displaces-accessibility",
+      "source": "Bluesky",
+      "first_seen": "2026-12-14T21:30:00.762101+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Accessible Web Development: An Escape Room Challenge",
+      "url": "https://www.24a11y.com/2026/accessible-web-development-an-escape-room-challenge/",
+      "canonical_url": "https://24a11y.com/2026/accessible-web-development-an-escape-room-challenge",
+      "source": "Bluesky",
+      "first_seen": "2026-12-14T21:30:00.762101+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "SpotCheck: an accessibility toolkit",
+      "url": "https://SpotCheck.tools",
+      "canonical_url": "https://spotcheck.tools",
+      "source": "Bluesky",
+      "first_seen": "2026-12-14T21:30:00.762101+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+      "url": "https://www.recall.ai/blog/ax-app-access",
+      "canonical_url": "https://recall.ai/blog/ax-app-access",
+      "source": "Hacker News",
+      "first_seen": "2026-12-15T00:00:08+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "digest:monthly:candidates",
+        "pool",
+        "days:2026-12-15"
+      ]
+    },
+    {
+      "title": "How I think about providing advice and guidance as an accessibility designer",
+      "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+      "canonical_url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer",
+      "source": "Bluesky",
+      "first_seen": "2026-12-15T16:38:11+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "digest:monthly:items",
+        "digest:monthly:candidates",
+        "pool",
+        "days:2026-12-16"
+      ]
+    },
+    {
+      "title": "Making complex numerical tables accessible in HTML - HTMHell",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/15/",
+      "canonical_url": "https://htmhell.dev/adventcalendar/2026/15",
+      "source": "Bluesky",
+      "first_seen": "2026-12-16T05:54:44.268080+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Live Regions in 2027 and Beyond",
+      "url": "https://www.24a11y.com/2026/live-regions-in-2027-and-beyond/",
+      "canonical_url": "https://24a11y.com/2026/live-regions-in-2027-and-beyond",
+      "source": "Bluesky",
+      "first_seen": "2026-12-16T17:09:31.696002+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "The “Can’t They Just” Conundrum",
+      "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+      "canonical_url": "https://24a11y.com/2026/the-cant-they-just-conundrum",
+      "source": "Sidebar, Bluesky",
+      "first_seen": "2026-12-16T17:09:31.696002+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Seven accessibility checkers on 107 known defects",
+      "url": "https://cogniumhq.substack.com/p/76-of-107-what-our-accessibility",
+      "canonical_url": "https://cogniumhq.substack.com/p/76-of-107-what-our-accessibility",
+      "source": "Hacker News",
+      "first_seen": "2026-12-17T00:00:18.762773+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "canonical_url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+      "source": "Smashing Magazine, Bluesky",
+      "first_seen": "2026-12-17T08:00:00+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "digest:monthly:items",
+        "digest:monthly:candidates",
+        "pool",
+        "days:2026-12-17"
+      ]
+    },
+    {
+      "title": "Does the Accessibility Maturity Model Work for Small Businesses?",
+      "url": "https://www.24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses/",
+      "canonical_url": "https://24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses",
+      "source": "Bluesky",
+      "first_seen": "2026-12-17T18:07:21+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "digest:daily:candidates",
+        "digest:weekly:candidates",
+        "pool"
+      ]
+    },
+    {
+      "title": "Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised",
+      "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+      "canonical_url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised",
+      "source": "Hacker News, Bluesky",
+      "first_seen": "2026-12-17T18:59:10.768060+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+      "canonical_url": "https://ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+      "source": "Bluesky",
+      "first_seen": "2026-12-17T23:36:27.894943+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Beyond the Checklist: Why Designers, Developers, and Content Authors Need Dedicated Accessibility Crafts",
+      "url": "https://www.24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts/",
+      "canonical_url": "https://24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts",
+      "source": "Bluesky",
+      "first_seen": "2026-12-18T06:02:05+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "digest:daily:candidates",
+        "digest:weekly:candidates",
+        "pool"
+      ]
+    },
+    {
+      "title": "Does accessibility reduce the cost of AI?",
+      "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+      "canonical_url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai",
+      "source": "Sidebar",
+      "first_seen": "2026-12-18T08:30:08+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "digest:monthly:candidates",
+        "pool",
+        "days:2026-12-18"
+      ]
+    },
+    {
+      "title": "The State of Video Accessibility in 2026",
+      "url": "https://www.24a11y.com/2026/the-state-of-video-accessibility-in-2026/",
+      "canonical_url": "https://24a11y.com/2026/the-state-of-video-accessibility-in-2026",
+      "source": "Bluesky",
+      "first_seen": "2026-12-18T18:51:31.431543+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "DOJ’s ADA Title II web accessibility rule explained",
+      "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+      "canonical_url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980",
+      "source": "UX Collective",
+      "first_seen": "2026-12-18T20:53:06+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "digest:monthly:candidates",
+        "pool",
+        "days:2026-12-18"
+      ]
+    },
+    {
+      "title": "The Accessibility of Four New Elements and Attributes in HTML",
+      "url": "https://www.24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html/",
+      "canonical_url": "https://24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html",
+      "source": "Bluesky",
+      "first_seen": "2026-12-19T21:13:30.114990+00:00",
+      "in_ranked_edition": true,
+      "origins": [
+        "pool",
+        "days:2026-12-19"
+      ]
+    },
+    {
+      "title": "text-scale and what it solves - HTMHell",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/19/",
+      "canonical_url": "https://htmhell.dev/adventcalendar/2026/19",
+      "source": "Bluesky",
+      "first_seen": "2026-12-20T00:54:23.958303+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Control Google Antigravity from Your Phone via macOS Accessibility",
+      "url": "https://github.com/farukalpay/antigravity-remote-control/",
+      "canonical_url": "https://github.com/farukalpay/antigravity-remote-control",
+      "source": "Hacker News",
+      "first_seen": "2026-12-20T13:36:27+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "digest:monthly:candidates",
+        "pool"
+      ]
+    },
+    {
+      "title": "Feeling the Interface: How Haptic Feedback Improves Accessibility for Deaf and Hard-of-Hearing Users",
+      "url": "https://www.24a11y.com/2026/feeling-the-interface-how-haptic-feedback-improves-accessibility-for-deaf-and-hard-of-hearing-users/",
+      "canonical_url": "https://24a11y.com/2026/feeling-the-interface-how-haptic-feedback-improves-accessibility-for-deaf-and-hard-of-hearing-users",
+      "source": "Bluesky",
+      "first_seen": "2026-12-20T20:00:41.276268+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Hancom Launches OpenDataLoader Accessure, PDF accessibility auto-tagging tool",
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf-accessure",
+      "canonical_url": "https://github.com/opendataloader-project/opendataloader-pdf-accessure",
+      "source": "Hacker News",
+      "first_seen": "2026-12-21T15:06:02.148846+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "How #NoMoreCRAPtions Became an Online Revolution and is Still Important Today",
+      "url": "https://www.24a11y.com/2026/how-nomorecraptions-became-an-online-revolution-and-is-still-important-today/",
+      "canonical_url": "https://24a11y.com/2026/how-nomorecraptions-became-an-online-revolution-and-is-still-important-today",
+      "source": "Bluesky",
+      "first_seen": "2026-12-21T22:59:42.968474+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "What’s in a Name? How Accessible Names Work (Or Sometimes Don’t)",
+      "url": "https://www.24a11y.com/2026/whats-in-a-name-how-accessible-names-work-or-sometimes-dont/",
+      "canonical_url": "https://24a11y.com/2026/whats-in-a-name-how-accessible-names-work-or-sometimes-dont",
+      "source": "Bluesky",
+      "first_seen": "2026-12-22T15:51:06.838260+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Show HN: AccessPulse – group Shopify accessibility barriers by who can fix them",
+      "url": "https://access.sycana.com",
+      "canonical_url": "https://access.sycana.com",
+      "source": "Hacker News",
+      "first_seen": "2026-12-22T21:26:15.946281+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    },
+    {
+      "title": "Use CSS to enforce the use of the <code>lang</code> attribute - HTMHell",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/23/",
+      "canonical_url": "https://htmhell.dev/adventcalendar/2026/23",
+      "source": "Bluesky",
+      "first_seen": "2026-12-23T15:28:14+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "digest:weekly:candidates",
+        "pool"
+      ]
+    },
+    {
+      "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+      "url": "https://news.ycombinator.com/item?id=51039415",
+      "canonical_url": "https://news.ycombinator.com/item?id=51039415",
+      "source": "Hacker News",
+      "first_seen": "2026-12-24T17:14:56.854033+00:00",
+      "in_ranked_edition": false,
+      "origins": [
+        "pool"
+      ]
+    }
+  ]
+}
