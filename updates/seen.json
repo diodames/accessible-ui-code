@@ -1,0 +1,369 @@
+{
+  "updated_at": "2026-12-26T02:30:00+00:00",
+  "items": {
+    "https://24a11y.com/2026/24-accessibility-things-that-bring-me-joy": {
+      "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+      "title": "24 Accessibility Things That Bring Me Joy",
+      "first_seen": "2026-12-01T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Personal essay; no durable UI-code rule"
+    },
+    "https://24a11y.com/2026/accessible-figures-with-figure-and-figcaption": {
+      "url": "https://www.24a11y.com/2026/accessible-figures-with-figure-and-figcaption/",
+      "title": "Accessible Figures with figure and figcaption",
+      "first_seen": "2026-12-13T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Caption does not replace alt; lone tables keep caption"
+    },
+    "https://24a11y.com/2026/accessible-web-development-an-escape-room-challenge": {
+      "url": "https://www.24a11y.com/2026/accessible-web-development-an-escape-room-challenge/",
+      "title": "Accessible Web Development: An Escape Room Challenge",
+      "first_seen": "2026-12-14T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Teaching game"
+    },
+    "https://24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts": {
+      "url": "https://www.24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts/",
+      "title": "Beyond the Checklist: Why Designers, Developers, and Content Authors Need Dedicated Accessibility Crafts",
+      "first_seen": "2026-12-18T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Role and craft essay; no new agent instruction"
+    },
+    "https://24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most": {
+      "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
+      "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
+      "first_seen": "2026-12-04T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Program strategy essay; no UI-code rule"
+    },
+    "https://24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses": {
+      "url": "https://www.24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses/",
+      "title": "Does the Accessibility Maturity Model Work for Small Businesses?",
+      "first_seen": "2026-12-17T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Organizational maturity essay; no code rule"
+    },
+    "https://24a11y.com/2026/feeling-the-interface-how-haptic-feedback-improves-accessibility-for-deaf-and-hard-of-hearing-users": {
+      "url": "https://www.24a11y.com/2026/feeling-the-interface-how-haptic-feedback-improves-accessibility-for-deaf-and-hard-of-hearing-users/",
+      "title": "Feeling the Interface: How Haptic Feedback Improves Accessibility for Deaf and Hard-of-Hearing Users",
+      "first_seen": "2026-12-20T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "Haptics matter, but WCAG 2.2 does not yet name them as a web requirement"
+    },
+    "https://24a11y.com/2026/forced-colour-testing": {
+      "url": "https://www.24a11y.com/2026/forced-colour-testing/",
+      "title": "Forced Colour Testing",
+      "first_seen": "2026-12-08T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Skill lacked a forced-colors / contrast-theme check"
+    },
+    "https://24a11y.com/2026/how-nomorecraptions-became-an-online-revolution-and-is-still-important-today": {
+      "url": "https://www.24a11y.com/2026/how-nomorecraptions-became-an-online-revolution-and-is-still-important-today/",
+      "title": "How #NoMoreCRAPtions Became an Online Revolution and is Still Important Today",
+      "first_seen": "2026-12-21T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Auto captions alone are not enough; folded into media rules"
+    },
+    "https://24a11y.com/2026/live-regions-in-2027-and-beyond": {
+      "url": "https://www.24a11y.com/2026/live-regions-in-2027-and-beyond/",
+      "title": "Live Regions in 2027 and Beyond",
+      "first_seen": "2026-12-16T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Prime live regions in the DOM before updating text; do not drop status/alert on one article"
+    },
+    "https://24a11y.com/2026/most-of-what-ive-learned-about-focus-styles": {
+      "url": "https://www.24a11y.com/2026/most-of-what-ive-learned-about-focus-styles/",
+      "title": "Most of What I’ve Learned About Focus Styles",
+      "first_seen": "2026-12-11T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Prefer outline rings; box-shadow fails forced colors and wrapped links"
+    },
+    "https://24a11y.com/2026/socioeconomic-barriers-to-web-access": {
+      "url": "https://www.24a11y.com/2026/socioeconomic-barriers-to-web-access/",
+      "title": "Socioeconomic Barriers to Web Access",
+      "first_seen": "2026-12-13T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Social essay"
+    },
+    "https://24a11y.com/2026/the-accessibility-book-club": {
+      "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
+      "title": "The Accessibility Book Club",
+      "first_seen": "2026-12-06T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Reading list; skill files stay instruction-only"
+    },
+    "https://24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html": {
+      "url": "https://www.24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html/",
+      "title": "The Accessibility of Four New Elements and Attributes in HTML",
+      "first_seen": "2026-12-19T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Native popover is ready to recommend; focusgroup and headingoffset stay on watch"
+    },
+    "https://24a11y.com/2026/the-cant-they-just-conundrum": {
+      "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+      "title": "The “Can’t They Just” Conundrum",
+      "first_seen": "2026-12-16T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Opinion"
+    },
+    "https://24a11y.com/2026/the-most-impactful-cognitive-shifts-in-wcag-2-2-and-3-0": {
+      "url": "https://www.24a11y.com/2026/the-most-impactful-cognitive-shifts-in-wcag-2-2-and-3-0/",
+      "title": "The Most Impactful Cognitive Shifts in WCAG 2.2 (and 3.0)",
+      "first_seen": "2026-12-13T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "WCAG 2.2 consistent help was missing; WCAG 3 wording stays on watch"
+    },
+    "https://24a11y.com/2026/the-state-of-video-accessibility-in-2026": {
+      "url": "https://www.24a11y.com/2026/the-state-of-video-accessibility-in-2026/",
+      "title": "The State of Video Accessibility in 2026",
+      "first_seen": "2026-12-18T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Skill lacked captions, transcripts, and embed checks; added media rules"
+    },
+    "https://24a11y.com/2026/whats-in-a-name-how-accessible-names-work-or-sometimes-dont": {
+      "url": "https://www.24a11y.com/2026/whats-in-a-name-how-accessible-names-work-or-sometimes-dont/",
+      "title": "What’s in a Name? How Accessible Names Work (Or Sometimes Don’t)",
+      "first_seen": "2026-12-22T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Decorative emoji/icons and mismatched aria-label pollute accessible names"
+    },
+    "https://24a11y.com/2026/why-accessibility-expertise-matters-more-in-an-ai-world": {
+      "url": "https://www.24a11y.com/2026/why-accessibility-expertise-matters-more-in-an-ai-world/",
+      "title": "Why Accessibility Expertise Matters More in an AI World",
+      "first_seen": "2026-12-09T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Opinion; skill already requires human checks"
+    },
+    "https://24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism": {
+      "url": "https://www.24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism/",
+      "title": "Why (Digital) Accessibility Is Failing: Systemic Ableism",
+      "first_seen": "2026-12-08T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Opinion essay"
+    },
+    "https://24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users": {
+      "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+      "title": "Writing Accessible Training Instructions for Screen Reader Users",
+      "first_seen": "2026-12-03T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Training-content guidance, outside generated UI code"
+    },
+    "https://24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you": {
+      "url": "https://www.24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you/",
+      "title": "You Can’t be Accessible if People Can’t Understand You",
+      "first_seen": "2026-12-08T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Plain-language essay; WCAG 3 watch covers future wording rules"
+    },
+    "https://24a11y.com/2026/your-ai-described-40-images-in-30-seconds-heres-the-fix": {
+      "url": "https://www.24a11y.com/2026/your-ai-described-40-images-in-30-seconds-heres-the-fix/",
+      "title": "Your AI Described 40 Images in 30 Seconds. Here’s the Fix",
+      "first_seen": "2026-12-11T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Alt must describe the image's job; AI alt is a first draft"
+    },
+    "https://access.sycana.com": {
+      "url": "https://access.sycana.com",
+      "title": "Show HN: AccessPulse – group Shopify accessibility barriers by who can fix them",
+      "first_seen": "2026-12-22T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Product launch; no durable skill rule"
+    },
+    "https://acd.lolaslab.co": {
+      "url": "https://acd.lolaslab.co",
+      "title": "ACD - Accessibility Compat Data",
+      "first_seen": "2026-10-12T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "Useful AT support data, still early; do not replace manual screen-reader checks yet"
+    },
+    "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised": {
+      "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised",
+      "title": "Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised",
+      "first_seen": "2026-12-17T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Confirms never-overlay rule"
+    },
+    "https://cogniumhq.substack.com/p/76-of-107-what-our-accessibility": {
+      "url": "https://cogniumhq.substack.com/p/76-of-107-what-our-accessibility",
+      "title": "Seven accessibility checkers on 107 known defects",
+      "first_seen": "2026-12-17T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Confirms automated checkers miss defects"
+    },
+    "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer": {
+      "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+      "title": "How I think about providing advice and guidance as an accessibility designer",
+      "first_seen": "2026-12-15T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Practice essay; skill already separates conformance from convention"
+    },
+    "https://ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web": {
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+      "title": "FTC Announces Claims Process for Companies Harmed by accessi’s Deceptive Promises About its Automated Web Accessibility Tool",
+      "first_seen": "2026-12-17T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Confirms never-overlay rule"
+    },
+    "https://github.com/farukalpay/antigravity-remote-control": {
+      "url": "https://github.com/farukalpay/antigravity-remote-control/",
+      "title": "Control Google Antigravity from Your Phone via macOS Accessibility",
+      "first_seen": "2026-12-20T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Desktop automation project, not a UI-code rule"
+    },
+    "https://github.com/opendataloader-project/opendataloader-pdf-accessure": {
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf-accessure",
+      "title": "Hancom Launches OpenDataLoader Accessure, PDF accessibility auto-tagging tool",
+      "first_seen": "2026-12-21T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "PDF tooling news; skill is front-end UI"
+    },
+    "https://github.com/orhun/molerat": {
+      "url": "https://github.com/orhun/molerat",
+      "title": "An accessibility and agentic layer for Rust UI applications, built on AccessKit",
+      "first_seen": "2026-12-11T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Native UI toolkit, outside web skill scope"
+    },
+    "https://htmhell.dev/adventcalendar/2026/13": {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/13/",
+      "title": "Accessible interactive SVG maps - HTMHell",
+      "first_seen": "2026-12-13T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "SVG map pattern; add a components note only if later sources agree"
+    },
+    "https://htmhell.dev/adventcalendar/2026/15": {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/15/",
+      "title": "Making complex numerical tables accessible in HTML - HTMHell",
+      "first_seen": "2026-12-16T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Confirms existing table caption/header rules"
+    },
+    "https://htmhell.dev/adventcalendar/2026/19": {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/19/",
+      "title": "text-scale and what it solves - HTMHell",
+      "first_seen": "2026-12-20T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "OS text-scale meta is Chromium-mobile only; recheck before requiring it"
+    },
+    "https://htmhell.dev/adventcalendar/2026/23": {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/23/",
+      "title": "Use CSS to enforce the use of the lang attribute - HTMHell",
+      "first_seen": "2026-12-23T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Confirms existing html lang rule; do not ship the page-blocking CSS trick"
+    },
+    "https://htmhell.dev/adventcalendar/2026/7": {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/7/",
+      "title": "Build an Accessible Responsive Header Navigation with HTML and CSS - HTMHell",
+      "first_seen": "2026-12-08T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Confirms native nav plus popover; skill already covers both"
+    },
+    "https://htmhell.dev/adventcalendar/2026/9": {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/9/",
+      "title": "An accessible product page that still looks good - HTMHell",
+      "first_seen": "2026-12-09T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Worked example of existing native-HTML rules"
+    },
+    "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai": {
+      "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+      "title": "Does accessibility reduce the cost of AI?",
+      "first_seen": "2026-12-18T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Business-case critique; skill already requires names, labels, and tree planning"
+    },
+    "https://kerfcss.dev": {
+      "url": "https://kerfcss.dev/",
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+      "first_seen": "2026-12-07T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "Possible verification tool; adopt only after it checks more than lint-level failures"
+    },
+    "https://news.ycombinator.com/item?id=50784844": {
+      "url": "https://news.ycombinator.com/item?id=50784844",
+      "title": "Show HN: I built an accessibility-first writing and research app",
+      "first_seen": "2026-12-06T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Product launch"
+    },
+    "https://news.ycombinator.com/item?id=51039415": {
+      "url": "https://news.ycombinator.com/item?id=51039415",
+      "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+      "first_seen": "2026-12-24T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Product tip, not a UI-code rule"
+    },
+    "https://pdfhound.com/examples/pdf-teardown": {
+      "url": "https://pdfhound.com/examples/pdf-teardown",
+      "title": "Show HN: An interactive teardown of PDF accessibility remediatio",
+      "first_seen": "2026-12-11T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "PDF remediation demo"
+    },
+    "https://productpicnic.com/archive/ai-displaces-accessibility": {
+      "url": "https://productpicnic.com/archive/ai-displaces-accessibility",
+      "title": "AI displaces accessibility",
+      "first_seen": "2026-12-14T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Opinion"
+    },
+    "https://recall.ai/blog/ax-app-access": {
+      "url": "https://www.recall.ai/blog/ax-app-access",
+      "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+      "first_seen": "2026-12-15T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Desktop OS permission news, not web UI instruction"
+    },
+    "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding": {
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "first_seen": "2026-12-17T00:00:00+00:00",
+      "decision": "proposed",
+      "reason": "Confirms native HTML, labels, and the check loop; sharpened verification.md"
+    },
+    "https://spotcheck.tools": {
+      "url": "https://spotcheck.tools/",
+      "title": "SpotCheck: an accessibility toolkit",
+      "first_seen": "2026-12-14T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "New toolkit; do not add until it earns a verification slot"
+    },
+    "https://support.insomniac.games/hc/en-us/articles/52228548716819-What-Accessibility-options-does-Marvel-s-Wolverine-feature": {
+      "url": "https://support.insomniac.games/hc/en-us/articles/52228548716819-What-Accessibility-options-does-Marvel-s-Wolverine-feature",
+      "title": "Marvel's Wolverine Wins Innovation in Accessibility Award",
+      "first_seen": "2026-12-11T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Game accessibility news"
+    },
+    "https://tetralogical.com/blog/2026/10/15/wcag3": {
+      "url": "https://tetralogical.com/blog/2026/10/15/wcag3/",
+      "title": "WCAG 3: a different future for accessibility",
+      "first_seen": "2026-10-15T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "WCAG 3 is still in progress; skill remains WCAG 2.2 AA"
+    },
+    "https://twitter.com/tenet_research/status/2130385383204794651": {
+      "url": "https://twitter.com/tenet_research/status/2130385383204794651",
+      "title": "Nvidia's 22y auditor, PWC, is reportedly considering resigning as NVDA auditor",
+      "first_seen": "2026-12-09T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "Ticker false positive, not the NVDA screen reader"
+    },
+    "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980": {
+      "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980",
+      "title": "DOJ’s ADA Title II web accessibility rule explained",
+      "first_seen": "2026-12-18T00:00:00+00:00",
+      "decision": "watch",
+      "reason": "US public-sector legal explainer; skill stays WCAG 2.2 AA and is not legal advice"
+    },
+    "https://vale.rocks/posts/aria-history": {
+      "url": "https://vale.rocks/posts/aria-history",
+      "title": "The History of WAI-ARIA",
+      "first_seen": "2026-12-07T00:00:00+00:00",
+      "decision": "ignore",
+      "reason": "History piece; no new agent instruction"
+    }
+  }
+}

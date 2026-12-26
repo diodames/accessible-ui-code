@@ -1,6 +1,6 @@
 # Verification
 
-Five layers: project rules, lint, runtime tests, a CI gate, and accessible component libraries. Each layer misses things, so use all of them **plus** manual testing. Automated tools catch structure, not meaning.
+Five layers: project rules, lint, runtime tests, a CI gate, and accessible component libraries. Each layer misses things, so use all of them **plus** manual testing. Automated tools catch structure, not meaning. A clean axe or lint run is not coverage of accessible names, captions, keyboard paths, or whether the UI makes sense.
 
 ## Layer 1: project rules
 
@@ -100,5 +100,8 @@ Always list them in the handoff:
 - **Screen reader:** NVDA + Firefox or Chrome on Windows, VoiceOver + Safari on macOS and iOS, and TalkBack on Android.
 - **Zoom** to 200% and 400%, and a 320px viewport.
 - **OS reduced-motion** setting turned on.
-- **Content quality:** alt text, link text, and error messages make sense.
-- **Voice control:** "click <visible label>" works.
+- **Forced colors / contrast themes:** Windows contrast themes, Firefox custom colors, or Chromium's forced-colors emulation. Focus rings, icons, and borders must remain visible.
+- **Content quality:** alt text, link text, and error messages make sense. Decorative icons and emoji inside named controls are silent. Captioned images still need alt.
+- **Voice control:** "click <visible label>" works. The accessible name must include the visible label.
+- **Media:** captions are present and readable; player controls work from the keyboard; embeds are checked, not assumed.
+- **Names:** icon-only and text-plus-icon controls announce the action, not the glyph.

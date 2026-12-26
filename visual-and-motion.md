@@ -17,7 +17,7 @@ Never write `outline: none` without a replacement. Use:
 }
 ```
 
-The ring needs 3:1 against nearby colors. Sticky headers and cookie banners must not cover the focused element. Use `scroll-padding-top` for sticky headers. (2.4.7, 2.4.11)
+The ring needs 3:1 against nearby colors. Prefer `outline` over a `box-shadow`-only ring: shadows disappear in forced-colors mode and wrap poorly on multi-line links. Sticky headers and cookie banners must not cover the focused element. Use `scroll-padding-top` for sticky headers. Check the page in forced-colors / contrast-theme mode. (2.4.7, 2.4.11, 1.4.11)
 
 ## Color alone
 
@@ -31,7 +31,7 @@ No horizontal scrolling at 320 CSS px, and nothing clipped at 200% or 400% zoom.
 
 Guard spatial motion (transforms, position, scale, parallax, auto-scroll) with `prefers-reduced-motion`. In Tailwind, use `motion-safe:` / `motion-reduce:`. Simple color or opacity transitions do not need a guard. WCAG 2.3.3 is AAA; treat this as required.
 
-No flashing more than 3 times per second. (2.3.1) Auto-playing background video needs a pause control, and text must never sit on video without enough contrast. (2.2.2)
+No flashing more than 3 times per second. (2.3.1) Auto-playing background video needs a pause control, and text must never sit on video without enough contrast. (2.2.2) Spoken video also needs captions; see the media section in [components.md](components.md).
 
 ```css
 @media (prefers-reduced-motion: no-preference) {

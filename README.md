@@ -19,6 +19,10 @@ Works with Claude Code, Codex, Cursor Agent, and other agents that support the o
 - **Check-and-fix loop** — lint or axe when possible, then a semantic review of names, labels, alt, and links
 - **Honest handoff** — report what ran and what still needs a person; never claim compliance
 
+## Keeping the skill current
+
+Kerning (`kerningdigest.com`) is the discovery feed. A weekly collector writes unseen accessibility candidates; proposed rule changes land as pull requests. See `.cursor/skills/updating-accessible-ui-code/SKILL.md`.
+
 ## Learn more
 
 [martinandrle.com/skills/accessibility](https://martinandrle.com/skills/accessibility.html)

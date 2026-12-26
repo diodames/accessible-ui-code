@@ -1,6 +1,6 @@
 # Components
 
-Load this file for dialog, drawer, menu, nav dropdown, tabs, select, combobox, switch, slider, accordion, tooltip, toast, carousel, table, or drag and drop. Prefer a library already in the project (see SKILL.md). Hand-build only when none fits, then follow the APG pattern in full.
+Load this file for dialog, drawer, popover, menu, nav dropdown, tabs, select, combobox, switch, slider, accordion, tooltip, toast, carousel, table, media, or drag and drop. Prefer a library already in the project (see SKILL.md). Hand-build only when none fits, then follow the APG pattern in full.
 
 ## Dialog / modal
 
@@ -24,6 +24,17 @@ AI failure: a div overlay with no role, no name, no focus trap, no Escape handli
   document.getElementById('close-settings').addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => opener.focus());
 </script>
+```
+
+## Popover / non-modal disclosure
+
+For a non-modal flyout, use the native popover API: a `<button popovertarget="id">` and an element with `popover`. The invoker gets expanded state from the platform, so do not also wire a redundant `aria-expanded` unless you are supporting a browser that lacks popover. Keyboard users move from the invoker into the popover; screen-reader virtual cursor still follows DOM order, so keep the popover near its trigger when you can. Light-dismiss and Escape close it. Do not use popover for a modal task that needs a focus trap — use `<dialog>` instead.
+
+```html
+<button type="button" popovertarget="filters">Filters</button>
+<div id="filters" popover>
+  <!-- filter controls -->
+</div>
 ```
 
 ## Site navigation with submenus
@@ -80,6 +91,12 @@ Provide a pause/stop button, and stop rotating on hover and focus. (2.2.2) Give 
 ## Data tables
 
 Use `<caption>`, `<th scope="col|row">`, and sortable headers as buttons with `aria-sort`. Large or virtualized tables must stay keyboard-reachable and use native table semantics, not canvas or fake scrollbars.
+
+## Media / video
+
+Do not ship autoplaying sound. Any media with speech needs captions; do not treat automatic captions as done until a person has checked names, punctuation, and timing. Provide a transcript when the spoken content matters. Audio description is required when the visuals carry information the soundtrack does not. (1.2.1, 1.2.2, 1.2.3, 1.2.5)
+
+Player controls must be keyboard operable, named, and visible on focus. Native `<video controls>` is a starting point, not a guarantee. Embedded YouTube or Vimeo players are often weaker than the same player on the host site — check the embed, including captions and focus order. Prefer a player that can expose captions, transcripts, and audio description when those tracks exist.
 
 ## Drag and drop
 
